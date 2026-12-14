@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 461,
-    "timeDay": 585,
-    "timeWeek": 506,
-    "timeMonth": 461,
-    "timeYear": 461,
+    "time": 466,
+    "timeDay": 546,
+    "timeWeek": 501,
+    "timeMonth": 466,
+    "timeYear": 466,
     "dailyMinutesDown": {}
   },
   {
@@ -23,16 +23,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/dashboard.iiot.wic.tw.ico",
     "slug": "滙智數據管理平台",
     "status": "up",
-    "uptime": "95.52%",
+    "uptime": "95.80%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "95.52%",
-    "uptimeYear": "95.52%",
-    "time": 1244,
-    "timeDay": 1381,
-    "timeWeek": 1270,
-    "timeMonth": 1244,
-    "timeYear": 1244,
+    "uptimeMonth": "95.80%",
+    "uptimeYear": "95.80%",
+    "time": 1240,
+    "timeDay": 1163,
+    "timeWeek": 1260,
+    "timeMonth": 1240,
+    "timeYear": 1240,
     "dailyMinutesDown": {
       "2026-11-30": 1001
     }
@@ -48,11 +48,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 981,
-    "timeDay": 726,
-    "timeWeek": 832,
-    "timeMonth": 981,
-    "timeYear": 981,
+    "time": 1019,
+    "timeDay": 1674,
+    "timeWeek": 947,
+    "timeMonth": 1019,
+    "timeYear": 1019,
     "dailyMinutesDown": {}
   }
 ]
